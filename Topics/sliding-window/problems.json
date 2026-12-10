@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-10T15:22:16.639Z",
+  "updatedAt": "2026-12-10T15:22:25.941Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.cpp",
           "sha": "868c854887f87d8b518655491f67977812459f93",
           "lastSyncedAt": "2026-12-10T15:22:07.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "0643-maximum-average-subarray-i/",
+      "readmePath": "0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0643-maximum-average-subarray-i.cpp",
+          "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.cpp",
+          "sha": "6e9196a40dfe179445f2bfdedcca0d0c82c50a1f",
+          "lastSyncedAt": "2026-12-10T15:22:25.941Z"
         }
       ]
     },
