@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:20:32.719Z",
+  "updatedAt": "2026-12-10T15:20:44.693Z",
   "problems": [
     {
       "frontendId": "209",
@@ -183,7 +183,7 @@
           "filename": "1423-maximum-points-you-can-obtain-from-cards.cpp",
           "path": "1423-maximum-points-you-can-obtain-from-cards/1423-maximum-points-you-can-obtain-from-cards.cpp",
           "sha": "71cfe0af620772114317e8db9698bcc7680484a7",
-          "lastSyncedAt": "2026-12-10T15:13:54.359Z"
+          "lastSyncedAt": "2026-12-10T15:20:44.693Z"
         }
       ]
     },
