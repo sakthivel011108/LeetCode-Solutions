@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-10T15:12:28.677Z",
+  "updatedAt": "2026-12-10T15:13:38.029Z",
   "problems": [
+    {
+      "frontendId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "problemName": "0930-binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "folderPath": "0930-binary-subarrays-with-sum/",
+      "readmePath": "0930-binary-subarrays-with-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0930-binary-subarrays-with-sum.cpp",
+          "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
+          "sha": "41a6799ff95aa8cd16fbd3a1a38894da4ae6862d",
+          "lastSyncedAt": "2026-12-10T15:13:38.029Z"
+        }
+      ]
+    },
     {
       "frontendId": "1456",
       "title": "Maximum Number of Vowels in a Substring of Given Length",
