@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T15:20:44.693Z",
+  "updatedAt": "2026-12-10T15:21:09.578Z",
   "problems": [
     {
       "frontendId": "209",
@@ -123,7 +123,7 @@
           "filename": "1658-minimum-operations-to-reduce-x-to-zero.cpp",
           "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.cpp",
           "sha": "cd01986b3cf7ccb4077032c76c801189463ce287",
-          "lastSyncedAt": "2026-12-10T15:14:29.122Z"
+          "lastSyncedAt": "2026-12-10T15:21:09.578Z"
         }
       ]
     }
