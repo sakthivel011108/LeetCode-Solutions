@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-10T15:21:09.578Z",
+  "updatedAt": "2026-12-10T15:21:21.678Z",
   "problems": [
     {
       "frontendId": "209",
@@ -263,7 +263,7 @@
           "filename": "2461-maximum-sum-of-distinct-subarrays-with-length-k.cpp",
           "path": "2461-maximum-sum-of-distinct-subarrays-with-length-k/2461-maximum-sum-of-distinct-subarrays-with-length-k.cpp",
           "sha": "8ba50893eda2549fbe7dd94579ee6302e2aa514b",
-          "lastSyncedAt": "2026-12-10T15:14:45.403Z"
+          "lastSyncedAt": "2026-12-10T15:21:21.678Z"
         }
       ]
     }
