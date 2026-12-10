@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-10T15:10:35.342Z",
+  "updatedAt": "2026-12-10T15:12:50.489Z",
   "problems": [
     {
       "frontendId": "389",
@@ -23,7 +23,7 @@
           "filename": "0389-find-the-difference.cpp",
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "adfcf48d0b410c833d39f9e7b57d1fca78101a5a",
-          "lastSyncedAt": "2026-12-10T15:10:35.342Z"
+          "lastSyncedAt": "2026-12-10T15:12:50.489Z"
         }
       ]
     }
