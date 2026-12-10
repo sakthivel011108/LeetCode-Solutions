@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:15:09.859Z",
+  "updatedAt": "2026-12-10T15:15:23.454Z",
   "problems": [
+    {
+      "frontendId": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "problemName": "0713-subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+      "folderPath": "0713-subarray-product-less-than-k/",
+      "readmePath": "0713-subarray-product-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0713-subarray-product-less-than-k.cpp",
+          "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.cpp",
+          "sha": "0bdacda2dbabfb8a0eadbcc100fb92b995a4f09c",
+          "lastSyncedAt": "2026-12-10T15:15:23.454Z"
+        }
+      ]
+    },
     {
       "frontendId": "904",
       "title": "Fruit Into Baskets",
