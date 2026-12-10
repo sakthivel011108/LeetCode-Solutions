@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:21:58.021Z",
+  "updatedAt": "2026-12-10T15:22:01.298Z",
   "problems": [
     {
       "frontendId": "209",
@@ -243,7 +243,7 @@
           "filename": "2134-minimum-swaps-to-group-all-1s-together-ii.cpp",
           "path": "2134-minimum-swaps-to-group-all-1s-together-ii/2134-minimum-swaps-to-group-all-1s-together-ii.cpp",
           "sha": "20426d0032346850a46df7aac3346083a7616d9c",
-          "lastSyncedAt": "2026-12-10T15:15:43.115Z"
+          "lastSyncedAt": "2026-12-10T15:22:01.298Z"
         }
       ]
     },
