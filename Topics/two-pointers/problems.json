@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-10T15:10:11.279Z",
+  "updatedAt": "2026-12-10T15:11:13.848Z",
   "problems": [
     {
       "frontendId": "28",
@@ -24,6 +24,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "sha": "d5a54bb047062e1c682a506a8f714ffba2fa8a6c",
           "lastSyncedAt": "2026-12-10T15:10:11.279Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "problemName": "0345-reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+      "folderPath": "0345-reverse-vowels-of-a-string/",
+      "readmePath": "0345-reverse-vowels-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0345-reverse-vowels-of-a-string.cpp",
+          "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
+          "sha": "2fcade6cd6698dc9990d8e3b0cfebaa6113371e1",
+          "lastSyncedAt": "2026-12-10T15:11:13.848Z"
         }
       ]
     }
