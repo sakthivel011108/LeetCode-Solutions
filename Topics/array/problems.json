@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:21:38.215Z",
+  "updatedAt": "2026-12-10T15:21:48.872Z",
   "problems": [
     {
       "frontendId": "209",
@@ -63,7 +63,7 @@
           "filename": "0713-subarray-product-less-than-k.cpp",
           "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.cpp",
           "sha": "0bdacda2dbabfb8a0eadbcc100fb92b995a4f09c",
-          "lastSyncedAt": "2026-12-10T15:15:23.454Z"
+          "lastSyncedAt": "2026-12-10T15:21:48.872Z"
         }
       ]
     },
