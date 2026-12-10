@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:24:27.862Z",
+  "updatedAt": "2026-12-10T15:24:36.857Z",
   "problems": [
     {
       "frontendId": "11",
@@ -324,6 +324,26 @@
           "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.cpp",
           "sha": "99a1c579a506a67d210f52a30ebe49a6f6556335",
           "lastSyncedAt": "2026-12-10T15:21:38.215Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1013",
+      "title": "Partition Array Into Three Parts With Equal Sum",
+      "slug": "partition-array-into-three-parts-with-equal-sum",
+      "problemName": "1013-partition-array-into-three-parts-with-equal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/",
+      "folderPath": "1013-partition-array-into-three-parts-with-equal-sum/",
+      "readmePath": "1013-partition-array-into-three-parts-with-equal-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1013-partition-array-into-three-parts-with-equal-sum.cpp",
+          "path": "1013-partition-array-into-three-parts-with-equal-sum/1013-partition-array-into-three-parts-with-equal-sum.cpp",
+          "sha": "63c9f590bad400271989d1427606596c1f0ce3df",
+          "lastSyncedAt": "2026-12-10T15:24:36.857Z"
         }
       ]
     },
