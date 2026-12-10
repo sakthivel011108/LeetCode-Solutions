@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-10T15:15:23.454Z",
+  "updatedAt": "2026-12-10T15:15:43.115Z",
   "problems": [
     {
       "frontendId": "713",
@@ -184,6 +184,26 @@
           "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.cpp",
           "sha": "cd01986b3cf7ccb4077032c76c801189463ce287",
           "lastSyncedAt": "2026-12-10T15:14:29.122Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2134",
+      "title": "Minimum Swaps to Group All 1's Together II",
+      "slug": "minimum-swaps-to-group-all-1s-together-ii",
+      "problemName": "2134-minimum-swaps-to-group-all-1s-together-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii/",
+      "folderPath": "2134-minimum-swaps-to-group-all-1s-together-ii/",
+      "readmePath": "2134-minimum-swaps-to-group-all-1s-together-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2134-minimum-swaps-to-group-all-1s-together-ii.cpp",
+          "path": "2134-minimum-swaps-to-group-all-1s-together-ii/2134-minimum-swaps-to-group-all-1s-together-ii.cpp",
+          "sha": "20426d0032346850a46df7aac3346083a7616d9c",
+          "lastSyncedAt": "2026-12-10T15:15:43.115Z"
         }
       ]
     },
