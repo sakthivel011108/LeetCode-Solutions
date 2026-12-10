@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T15:13:21.206Z",
+  "updatedAt": "2026-12-10T15:13:38.029Z",
   "problems": [
     {
       "frontendId": "242",
@@ -64,6 +64,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "adfcf48d0b410c833d39f9e7b57d1fca78101a5a",
           "lastSyncedAt": "2026-12-10T15:12:50.489Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "problemName": "0930-binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "folderPath": "0930-binary-subarrays-with-sum/",
+      "readmePath": "0930-binary-subarrays-with-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0930-binary-subarrays-with-sum.cpp",
+          "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
+          "sha": "41a6799ff95aa8cd16fbd3a1a38894da4ae6862d",
+          "lastSyncedAt": "2026-12-10T15:13:38.029Z"
         }
       ]
     }
