@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:22:35.210Z",
+  "updatedAt": "2026-12-10T15:22:57.453Z",
   "problems": [
     {
       "frontendId": "11",
@@ -124,6 +124,26 @@
           "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.cpp",
           "sha": "22cca0b0c6b74e44a63646023a670f447caa71d6",
           "lastSyncedAt": "2026-12-10T15:21:02.326Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0905-sort-array-by-parity.cpp",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.cpp",
+          "sha": "0aadc6f771ab6ae55fd65693ac840510ed8f0bd4",
+          "lastSyncedAt": "2026-12-10T15:22:57.453Z"
         }
       ]
     },
