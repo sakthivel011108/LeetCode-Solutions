@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:22:01.298Z",
+  "updatedAt": "2026-12-10T15:22:07.124Z",
   "problems": [
     {
       "frontendId": "209",
@@ -23,7 +23,7 @@
           "filename": "0209-minimum-size-subarray-sum.cpp",
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.cpp",
           "sha": "868c854887f87d8b518655491f67977812459f93",
-          "lastSyncedAt": "2026-12-10T15:15:51.406Z"
+          "lastSyncedAt": "2026-12-10T15:22:07.124Z"
         }
       ]
     },
