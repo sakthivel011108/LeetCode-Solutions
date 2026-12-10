@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T15:20:23.011Z",
+  "updatedAt": "2026-12-10T15:22:57.453Z",
   "problems": [
     {
       "frontendId": "242",
@@ -44,6 +44,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.cpp",
           "sha": "adfcf48d0b410c833d39f9e7b57d1fca78101a5a",
           "lastSyncedAt": "2026-12-10T15:19:49.263Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0905-sort-array-by-parity.cpp",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.cpp",
+          "sha": "0aadc6f771ab6ae55fd65693ac840510ed8f0bd4",
+          "lastSyncedAt": "2026-12-10T15:22:57.453Z"
         }
       ]
     }
