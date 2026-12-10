@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:26:13.503Z",
+  "updatedAt": "2026-12-10T16:14:37.152Z",
   "problems": [
     {
       "frontendId": "14",
@@ -144,6 +144,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
           "sha": "2fcade6cd6698dc9990d8e3b0cfebaa6113371e1",
           "lastSyncedAt": "2026-12-10T15:20:13.012Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0383-ransom-note.cpp",
+          "path": "0383-ransom-note/0383-ransom-note.cpp",
+          "sha": "27685b01ffb4d174e834cee2a97e43c9e0f0a537",
+          "lastSyncedAt": "2026-12-10T16:14:37.152Z"
         }
       ]
     },
