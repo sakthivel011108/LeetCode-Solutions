@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:22:57.453Z",
+  "updatedAt": "2026-12-10T15:23:10.926Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.cpp",
           "sha": "868c854887f87d8b518655491f67977812459f93",
           "lastSyncedAt": "2026-12-10T15:22:07.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0442-find-all-duplicates-in-an-array.cpp",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.cpp",
+          "sha": "048e38c35e37d8401aa0f8b55364aab0a9a8cfff",
+          "lastSyncedAt": "2026-12-10T15:23:10.926Z"
         }
       ]
     },
