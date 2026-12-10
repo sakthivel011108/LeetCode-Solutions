@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T15:13:38.029Z",
+  "updatedAt": "2026-12-10T15:13:54.359Z",
   "problems": [
     {
       "frontendId": "930",
@@ -24,6 +24,26 @@
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
           "sha": "41a6799ff95aa8cd16fbd3a1a38894da4ae6862d",
           "lastSyncedAt": "2026-12-10T15:13:38.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1423",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "problemName": "1423-maximum-points-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+      "folderPath": "1423-maximum-points-you-can-obtain-from-cards/",
+      "readmePath": "1423-maximum-points-you-can-obtain-from-cards/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1423-maximum-points-you-can-obtain-from-cards.cpp",
+          "path": "1423-maximum-points-you-can-obtain-from-cards/1423-maximum-points-you-can-obtain-from-cards.cpp",
+          "sha": "71cfe0af620772114317e8db9698bcc7680484a7",
+          "lastSyncedAt": "2026-12-10T15:13:54.359Z"
         }
       ]
     }
