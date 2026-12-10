@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:16:04.974Z",
+  "updatedAt": "2026-12-10T15:20:32.719Z",
   "problems": [
     {
       "frontendId": "209",
@@ -103,7 +103,7 @@
           "filename": "0930-binary-subarrays-with-sum.cpp",
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.cpp",
           "sha": "41a6799ff95aa8cd16fbd3a1a38894da4ae6862d",
-          "lastSyncedAt": "2026-12-10T15:13:38.029Z"
+          "lastSyncedAt": "2026-12-10T15:20:32.719Z"
         }
       ]
     },
