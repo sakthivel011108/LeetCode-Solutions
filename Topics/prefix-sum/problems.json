@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T15:57:43.793Z",
+  "updatedAt": "2026-12-11T16:13:27.872Z",
   "problems": [
     {
       "frontendId": "209",
@@ -103,7 +103,7 @@
           "filename": "1248-count-number-of-nice-subarrays.cpp",
           "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.cpp",
           "sha": "e9990fdbaec791ca75a09f0646b67c769512b2cf",
-          "lastSyncedAt": "2026-12-11T15:57:43.793Z"
+          "lastSyncedAt": "2026-12-11T16:13:27.872Z"
         }
       ]
     },
