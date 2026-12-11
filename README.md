@@ -74,3 +74,27 @@ My Data Structures and Algorithms journey using C++.
 | [Two Pointers](Topics/two-pointers/) | 13 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+<!---LeetCode Topics End-->
