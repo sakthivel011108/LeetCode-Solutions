@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T15:09:48.905Z",
+  "updatedAt": "2026-12-15T15:10:00.785Z",
   "problems": [
     {
       "frontendId": "1",
@@ -323,7 +323,7 @@
           "filename": "2461-maximum-sum-of-distinct-subarrays-with-length-k.cpp",
           "path": "2461-maximum-sum-of-distinct-subarrays-with-length-k/2461-maximum-sum-of-distinct-subarrays-with-length-k.cpp",
           "sha": "8ba50893eda2549fbe7dd94579ee6302e2aa514b",
-          "lastSyncedAt": "2026-12-15T14:59:31.549Z"
+          "lastSyncedAt": "2026-12-15T15:10:00.785Z"
         }
       ]
     }
