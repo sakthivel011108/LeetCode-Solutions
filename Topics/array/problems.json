@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T15:11:09.995Z",
+  "updatedAt": "2026-12-15T15:11:22.911Z",
   "problems": [
     {
       "frontendId": "1",
@@ -423,7 +423,7 @@
           "filename": "0905-sort-array-by-parity.cpp",
           "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.cpp",
           "sha": "0aadc6f771ab6ae55fd65693ac840510ed8f0bd4",
-          "lastSyncedAt": "2026-12-10T15:22:57.453Z"
+          "lastSyncedAt": "2026-12-15T15:11:22.911Z"
         }
       ]
     },
