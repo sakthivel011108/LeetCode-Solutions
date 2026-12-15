@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T15:09:13.073Z",
+  "updatedAt": "2026-12-15T15:09:31.949Z",
   "problems": [
     {
       "frontendId": "1",
@@ -263,7 +263,7 @@
           "filename": "0992-subarrays-with-k-different-integers.cpp",
           "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.cpp",
           "sha": "f970ba0c7ba09560581c3c9704690494d3acc7e8",
-          "lastSyncedAt": "2026-12-15T14:58:29.744Z"
+          "lastSyncedAt": "2026-12-15T15:09:31.949Z"
         }
       ]
     },
