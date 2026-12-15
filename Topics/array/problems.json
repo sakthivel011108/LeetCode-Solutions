@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T15:12:51.856Z",
+  "updatedAt": "2026-12-15T15:13:03.358Z",
   "problems": [
     {
       "frontendId": "1",
@@ -183,7 +183,7 @@
           "filename": "0136-single-number.cpp",
           "path": "0136-single-number/0136-single-number.cpp",
           "sha": "4618313b483a92b530b632259152ea2799700438",
-          "lastSyncedAt": "2026-12-10T15:25:35.060Z"
+          "lastSyncedAt": "2026-12-15T15:13:03.358Z"
         }
       ]
     },
