@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T15:09:13.073Z",
+  "updatedAt": "2026-12-15T15:09:23.927Z",
   "problems": [
     {
       "frontendId": "209",
@@ -203,7 +203,7 @@
           "filename": "1423-maximum-points-you-can-obtain-from-cards.cpp",
           "path": "1423-maximum-points-you-can-obtain-from-cards/1423-maximum-points-you-can-obtain-from-cards.cpp",
           "sha": "71cfe0af620772114317e8db9698bcc7680484a7",
-          "lastSyncedAt": "2026-12-15T14:58:14.897Z"
+          "lastSyncedAt": "2026-12-15T15:09:23.927Z"
         }
       ]
     },
