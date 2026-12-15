@@ -97,4 +97,16 @@ My Data Structures and Algorithms journey using C++.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 <!---LeetCode Topics End-->
