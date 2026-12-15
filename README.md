@@ -6,17 +6,16 @@ My Data Structures and Algorithms journey using C++.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 43 | 25 | 17 | 1 |
+| 44 | 26 | 17 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 21 |
+| 0 days | 5 days | 22 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 2 |
 | 2026-11-07 | 4 |
 | 2026-11-09 | 2 |
 | 2026-11-11 | 2 |
@@ -29,22 +28,23 @@ My Data Structures and Algorithms journey using C++.
 | 2026-12-07 | 2 |
 | 2026-12-08 | 6 |
 | 2026-12-09 | 2 |
+| 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 74% |
-| Hash Table | 15 | 35% |
-| Sliding Window | 15 | 35% |
+| Array | 32 | 73% |
+| Hash Table | 16 | 36% |
+| Sliding Window | 15 | 34% |
 | Two Pointers | 13 | 30% |
-| String | 10 | 23% |
+| String | 11 | 25% |
 | Binary Search | 7 | 16% |
 | Prefix Sum | 7 | 16% |
 | Sorting | 7 | 16% |
+| Counting | 4 | 9% |
 | Math | 4 | 9% |
-| Bit Manipulation | 3 | 7% |
 
 ## Topics
 
