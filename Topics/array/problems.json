@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T15:10:46.554Z",
+  "updatedAt": "2026-12-15T15:10:57.758Z",
   "problems": [
     {
       "frontendId": "1",
@@ -543,7 +543,7 @@
           "filename": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.cpp",
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.cpp",
           "sha": "1ca0d0518f57a17a43a397025b2016c749539862",
-          "lastSyncedAt": "2026-12-10T15:22:16.639Z"
+          "lastSyncedAt": "2026-12-15T15:10:57.758Z"
         }
       ]
     },
