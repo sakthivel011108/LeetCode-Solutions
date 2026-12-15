@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T15:12:31.237Z",
+  "updatedAt": "2026-12-15T15:12:51.856Z",
   "problems": [
     {
       "frontendId": "1",
@@ -123,7 +123,7 @@
           "filename": "0350-intersection-of-two-arrays-ii.cpp",
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
           "sha": "bf9db1c55e8117338d0ad26e33e0d5d60f6a455f",
-          "lastSyncedAt": "2026-12-10T15:25:19.753Z"
+          "lastSyncedAt": "2026-12-15T15:12:51.856Z"
         }
       ]
     },
