@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T15:11:22.911Z",
+  "updatedAt": "2026-12-15T15:11:39.615Z",
   "problems": [
     {
       "frontendId": "11",
@@ -183,7 +183,7 @@
           "filename": "0287-find-the-duplicate-number.cpp",
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
           "sha": "7ef9f99de4910addeb9a6838eecf63b2011e5a58",
-          "lastSyncedAt": "2026-12-10T15:23:22.254Z"
+          "lastSyncedAt": "2026-12-15T15:11:39.615Z"
         }
       ]
     },
