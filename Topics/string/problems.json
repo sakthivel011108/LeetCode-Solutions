@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T15:09:10.154Z",
+  "updatedAt": "2026-12-15T15:12:46.950Z",
   "problems": [
     {
       "frontendId": "14",
@@ -83,7 +83,7 @@
           "filename": "0125-valid-palindrome.cpp",
           "path": "0125-valid-palindrome/0125-valid-palindrome.cpp",
           "sha": "d1d4799d2436f268ab66d2af7020178286249341",
-          "lastSyncedAt": "2026-12-10T15:25:10.406Z"
+          "lastSyncedAt": "2026-12-15T15:12:46.950Z"
         }
       ]
     },
