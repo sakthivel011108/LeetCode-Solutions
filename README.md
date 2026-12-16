@@ -6,17 +6,16 @@ My Data Structures and Algorithms journey using C++.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 26 | 17 | 1 |
+| 45 | 27 | 17 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 5 days | 22 |
+| 1 days | 5 days | 23 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-07 | 4 |
 | 2026-11-09 | 2 |
 | 2026-11-11 | 2 |
 | 2026-11-13 | 2 |
@@ -30,16 +29,17 @@ My Data Structures and Algorithms journey using C++.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 73% |
+| Array | 32 | 71% |
 | Hash Table | 16 | 36% |
-| Sliding Window | 15 | 34% |
-| Two Pointers | 13 | 30% |
-| String | 11 | 25% |
+| Sliding Window | 15 | 33% |
+| Two Pointers | 14 | 31% |
+| String | 12 | 27% |
 | Binary Search | 7 | 16% |
 | Prefix Sum | 7 | 16% |
 | Sorting | 7 | 16% |
@@ -68,10 +68,10 @@ My Data Structures and Algorithms journey using C++.
 | [Queue](Topics/queue/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 7 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
 
