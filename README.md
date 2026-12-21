@@ -6,17 +6,16 @@ My Data Structures and Algorithms journey using C++.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 45 | 27 | 17 | 1 |
+| 46 | 28 | 17 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 23 |
+| 1 days | 5 days | 24 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-09 | 2 |
 | 2026-11-11 | 2 |
 | 2026-11-13 | 2 |
 | 2026-11-15 | 2 |
@@ -30,19 +29,20 @@ My Data Structures and Algorithms journey using C++.
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 71% |
-| Hash Table | 16 | 36% |
+| Array | 32 | 70% |
+| Hash Table | 16 | 35% |
 | Sliding Window | 15 | 33% |
-| Two Pointers | 14 | 31% |
-| String | 12 | 27% |
-| Binary Search | 7 | 16% |
-| Prefix Sum | 7 | 16% |
-| Sorting | 7 | 16% |
+| Two Pointers | 15 | 33% |
+| String | 13 | 28% |
+| Binary Search | 7 | 15% |
+| Prefix Sum | 7 | 15% |
+| Sorting | 7 | 15% |
 | Counting | 4 | 9% |
 | Math | 4 | 9% |
 
@@ -66,12 +66,14 @@ My Data Structures and Algorithms journey using C++.
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Queue](Topics/queue/) | 1 |
+| [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 7 |
-| [String](Topics/string/) | 13 |
+| [Stack](Topics/stack/) | 1 |
+| [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
 
