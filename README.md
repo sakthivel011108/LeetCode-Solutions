@@ -102,6 +102,7 @@ My Data Structures and Algorithms journey using C++.
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0392-is-subsequence](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
@@ -110,6 +111,7 @@ My Data Structures and Algorithms journey using C++.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0392-is-subsequence](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
@@ -128,4 +130,8 @@ My Data Structures and Algorithms journey using C++.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0392-is-subsequence](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 <!---LeetCode Topics End-->
