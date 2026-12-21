@@ -106,6 +106,7 @@ My Data Structures and Algorithms journey using C++.
 | [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,10 +114,12 @@ My Data Structures and Algorithms journey using C++.
 | [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0680-valid-palindrome-ii](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/sakthivel011108/LeetCode-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
