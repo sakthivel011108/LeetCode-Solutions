@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T15:13:37.137Z",
+  "updatedAt": "2026-12-21T08:05:15.452Z",
   "problems": [
     {
       "frontendId": "14",
@@ -244,6 +244,26 @@
           "path": "0680-valid-palindrome-ii/0680-valid-palindrome-ii.cpp",
           "sha": "4308cd1103286ff35ad4ca22887094b44b7ab2ca",
           "lastSyncedAt": "2026-12-15T15:13:30.141Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "problemName": "0844-backspace-string-compare",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+      "folderPath": "0844-backspace-string-compare/",
+      "readmePath": "0844-backspace-string-compare/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0844-backspace-string-compare.cpp",
+          "path": "0844-backspace-string-compare/0844-backspace-string-compare.cpp",
+          "sha": "43c207ec1eb44c6d88136d37a54d2c51df995648",
+          "lastSyncedAt": "2026-12-21T08:05:15.452Z"
         }
       ]
     },
