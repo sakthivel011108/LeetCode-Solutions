@@ -6,7 +6,7 @@ My Data Structures and Algorithms journey using C++.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 47 | 28 | 18 | 1 |
+| 48 | 29 | 18 | 1 |
 
 ## Activity
 
@@ -29,22 +29,22 @@ My Data Structures and Algorithms journey using C++.
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-21 | 2 |
+| 2026-12-21 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 68% |
-| Hash Table | 16 | 34% |
-| Two Pointers | 16 | 34% |
-| Sliding Window | 15 | 32% |
-| String | 14 | 30% |
+| Array | 32 | 67% |
+| Two Pointers | 17 | 35% |
+| Hash Table | 16 | 33% |
+| Sliding Window | 15 | 31% |
+| String | 15 | 31% |
 | Binary Search | 7 | 15% |
 | Prefix Sum | 7 | 15% |
 | Sorting | 7 | 15% |
-| Counting | 4 | 9% |
-| Math | 4 | 9% |
+| Counting | 4 | 8% |
+| Math | 4 | 8% |
 
 ## Topics
 
@@ -57,7 +57,7 @@ My Data Structures and Algorithms journey using C++.
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Table](Topics/hash-table/) | 16 |
@@ -70,10 +70,10 @@ My Data Structures and Algorithms journey using C++.
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 17 |
+| [Two Pointers](Topics/two-pointers/) | 18 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
 
