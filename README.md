@@ -6,7 +6,7 @@ My Data Structures and Algorithms journey using C++.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 46 | 28 | 17 | 1 |
+| 47 | 28 | 18 | 1 |
 
 ## Activity
 
@@ -29,17 +29,17 @@ My Data Structures and Algorithms journey using C++.
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-21 | 1 |
+| 2026-12-21 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 70% |
-| Hash Table | 16 | 35% |
-| Sliding Window | 15 | 33% |
-| Two Pointers | 15 | 33% |
-| String | 13 | 28% |
+| Array | 32 | 68% |
+| Hash Table | 16 | 34% |
+| Two Pointers | 16 | 34% |
+| Sliding Window | 15 | 32% |
+| String | 14 | 30% |
 | Binary Search | 7 | 15% |
 | Prefix Sum | 7 | 15% |
 | Sorting | 7 | 15% |
@@ -59,7 +59,7 @@ My Data Structures and Algorithms journey using C++.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
-| [Greedy](Topics/greedy/) | 3 |
+| [Greedy](Topics/greedy/) | 4 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 4 |
@@ -70,10 +70,10 @@ My Data Structures and Algorithms journey using C++.
 | [Sliding Window](Topics/sliding-window/) | 15 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 14 |
+| [String](Topics/string/) | 15 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 16 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
 
