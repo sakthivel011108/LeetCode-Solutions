@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T08:05:15.452Z",
+  "updatedAt": "2026-12-21T09:30:19.933Z",
   "problems": [
     {
       "frontendId": "11",
@@ -324,6 +324,26 @@
           "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.cpp",
           "sha": "0aadc6f771ab6ae55fd65693ac840510ed8f0bd4",
           "lastSyncedAt": "2026-12-15T15:11:22.911Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2486",
+      "title": "Append Characters to String to Make Subsequence",
+      "slug": "append-characters-to-string-to-make-subsequence",
+      "problemName": "2486-append-characters-to-string-to-make-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/",
+      "folderPath": "2486-append-characters-to-string-to-make-subsequence/",
+      "readmePath": "2486-append-characters-to-string-to-make-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2486-append-characters-to-string-to-make-subsequence.cpp",
+          "path": "2486-append-characters-to-string-to-make-subsequence/2486-append-characters-to-string-to-make-subsequence.cpp",
+          "sha": "951e075ae1d63022cf86006ce5da276daad2f9a0",
+          "lastSyncedAt": "2026-12-21T09:30:19.933Z"
         }
       ]
     }
