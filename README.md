@@ -6,17 +6,16 @@ My Data Structures and Algorithms journey using C++.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 29 | 18 | 1 |
+| 49 | 30 | 18 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 24 |
+| 2 days | 5 days | 25 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-11 | 2 |
 | 2026-11-13 | 2 |
 | 2026-11-15 | 2 |
 | 2026-11-29 | 2 |
@@ -30,19 +29,20 @@ My Data Structures and Algorithms journey using C++.
 | 2026-12-11 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-21 | 3 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 67% |
-| Two Pointers | 17 | 35% |
+| Array | 33 | 67% |
+| Two Pointers | 18 | 37% |
 | Hash Table | 16 | 33% |
 | Sliding Window | 15 | 31% |
 | String | 15 | 31% |
-| Binary Search | 7 | 15% |
-| Prefix Sum | 7 | 15% |
-| Sorting | 7 | 15% |
+| Sorting | 8 | 16% |
+| Binary Search | 7 | 14% |
+| Prefix Sum | 7 | 14% |
 | Counting | 4 | 8% |
 | Math | 4 | 8% |
 
@@ -50,7 +50,7 @@ My Data Structures and Algorithms journey using C++.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 32 |
+| [Array](Topics/array/) | 33 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -68,12 +68,12 @@ My Data Structures and Algorithms journey using C++.
 | [Queue](Topics/queue/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 15 |
-| [Sorting](Topics/sorting/) | 7 |
+| [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
 
